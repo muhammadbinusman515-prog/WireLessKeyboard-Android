@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">WirelessKeyboard</string>
+
+    <!-- Connection form -->
+    <string name="hint_host">Windows server IP (e.g. 192.168.1.50)</string>
+    <string name="hint_port">Port</string>
+    <string name="default_port">5005</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+
+    <!-- Text form -->
+    <string name="hint_text">Type text to send</string>
+    <string name="btn_send">Send</string>
+    <string name="send_with_enter">Send with Enter (auto-submit)</string>
+
+    <!-- Special keys -->
+    <string name="btn_enter">Enter</string>
+    <string name="btn_backspace">Backspace</string>
+    <string name="btn_tab">Tab</string>
+    <string name="btn_up">Up</string>
+    <string name="btn_down">Down</string>
+    <string name="btn_left">Left</string>
+    <string name="btn_right">Right</string>
+
+    <!-- Status messages -->
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting to %1$s:%2$d…</string>
+    <string name="status_connected">Connected to %1$s:%2$d</string>
+    <string name="status_connect_failed">Connect failed: %1$s</string>
+    <string name="status_sent">Sent. Server reply: %1$s</string>
+    <string name="status_send_failed">Send failed: %1$s</string>
+    <string name="status_err_host">Please enter the server IP.</string>
+    <string name="status_err_port">Please enter a valid port number.</string>
+    <string name="status_err_empty">Nothing to send.</string>
+</resources>
